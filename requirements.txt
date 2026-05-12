@@ -1,0 +1,6 @@
+# GeoPulse Dependencies
+opencv-python
+numpy
+matplotlib
+scipy
+scikit-image
